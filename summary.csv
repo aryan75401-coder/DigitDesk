@@ -1,0 +1,5 @@
+model,batch,total,mistakes,queued,escaped,accuracy_pct,review_pct,accepted_error_pct
+Forest,clean,360,17,63,1,95.28,17.5,0.34
+Forest,shifted,360,173,314,6,51.94,87.22,13.04
+Logistic,clean,360,14,56,2,96.11,15.56,0.66
+Logistic,shifted,360,211,179,85,41.39,49.72,46.96
